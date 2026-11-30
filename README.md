@@ -1,10 +1,14 @@
 # Hi, I'm Lakshay Kalra ☕
 
+<img align="right" src="assets/lakshay-portrait.webp" alt="Lakshay Kalra smiling with his arms crossed" width="180" />
+
 **Designer & developer** · New Delhi, India
 
-I design and build websites, online stores, and apps. I enjoy working across the whole product, from the first Figma sketches to the code that brings them to life.
+I like seeing an idea through, from the first Figma sketch to the details that make a product work. That has taken me from designing a millet store to building a focus timer for the Mac.
 
-I'm studying Industrial IoT at GGSIPU and exploring how software, data, and AI can solve practical problems.
+I'm studying Industrial IoT at GGSIPU and exploring how software, data, and AI can solve practical problems. This is a little collection of what I've been building.
+
+<br clear="right" />
 
 ## Selected projects
 
@@ -34,8 +38,10 @@ A website for a student consulting chapter, bringing its work, research library,
 
 During my internship at Nutri Naari, I worked on the store and company website, product images, and growth channels. At 180 Degrees Consulting VIPS, I also worked on strategy and analytics projects.
 
-I'm interested in AI and machine learning, automation, and the decisions that turn an idea into something useful.
+I'm curious about AI and machine learning, automation, and the choices that turn an idea into something people can use.
 
 ## Let's connect
+
+Have an idea for a website or app? I'd love to hear about it.
 
 [LinkedIn](https://www.linkedin.com/in/lakshay-kalra-072719271/) · [Email](mailto:lkalra.3350@gmail.com)
